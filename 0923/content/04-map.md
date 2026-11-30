@@ -89,12 +89,11 @@ date: 11/25
 note: As taught. Groups checked the 11/11 activity board against the research on task-based language teaching and compared it with problem-based and project-based learning; read fifteen papers by Vahid Aryadoust on validity, the four skills, materials and AI; then built a task-based listening or speaking chatbot on Mizou, sorted assessment of, for and as learning, and practised US, UK and Australian English role-plays on Yoodli. Validity and reliability lead straight into W13 on digital assessment.
 links: 13
 
-## W13 · Digital assessment and test design
+## W13 · Online teaching: modes, evidence, skills, live and asynchronous lessons
 week: 13
 date: 12/02
-note: Examine how digital assessments produce scores or feedback and what conclusions those results justify. Consider the intended construct, scoring process and consequences of using the assessment.
+note: As taught (originally planned: digital assessment and test design; assessment purposes and validity were covered in W12). Groups read twenty studies on emergency remote versus planned online teaching, interaction and presence, the evidence on online, blended and flipped learning, online teaching skills, cameras and fatigue, and blended sequences and virtual exchange. In the online lab they compared camera, voice and chat, taught a five-minute online micro-teach observed with an e-CIC sheet, turned it into a five-stage blended sequence, and wrote an asynchronous e-tivity.
 links: 14
-refs: chapellevoss2016
 
 ## W14 · Ethics, privacy, copyright, academic integrity
 week: 14

@@ -11,7 +11,7 @@ wide: yes
 - **Hodges et al. (2020)** is a magazine article without a DOI. Its full text could not be checked for this page; the card gives only its main argument.
 - **Garrison, Anderson & Archer** is usually cited as 2000; the DOI record dates the issue 1999. The card on page 1 describes the framework as widely used; the full text was not checked.
 - **Salmon (2013)** is a book without a DOI.
-- **AI on page 7:** Kohnke et al. (2023) was checked against Crossref on 1 December 2026 (abstract only). The Aryadoust papers and Wiliam (2011) are summarised on the [11/25 page](../1125/#p-r). The ways of using AI in the activity bank are our suggestions, not research findings.
+- **AI on pages 6–7:** Kohnke et al. (2023) was checked against Crossref on 1 December 2026 (abstract only). The Aryadoust papers and Wiliam (2011) are summarised on the [11/25 page](../1125/#p-r). The ways of using AI in the activity bank and the build steps on page 7 are our suggestions, not research findings. Tool menus and settings on page 7 were described as of 1 December 2026 and change often.
 - **Online-first dates.** Kohnke & Moorhouse and Moorhouse, Li & Walsh first appeared online in 2020–2021; we cite the year of the journal issue.
 - **Not language-specific:** Means et al., Bernard et al., Martin et al., Castelli & Sarvary, Bailenson, Rapanta et al. and Garrison et al. studied online education in general. Moore wrote about distance education in general.
 

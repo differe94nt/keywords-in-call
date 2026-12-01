@@ -1,6 +1,6 @@
 # Activity bank & AI
 
-Sixteen activities for online English classes — **live**, **asynchronous** and **in between** — each with the skill it practises, the interaction it creates, **how AI can help** and **what to check**. Then a guide to using AI at each of the five stages of a blended sequence, three prompts to copy, and rules for using AI with learners. Pick activities from here for the micro-teach and the five-stage plan on page 6.
+Sixteen activities for online English classes — **live**, **asynchronous** and **in between** — each with the skill it practises, the interaction it creates, **how AI can help** and **what to check**. Then a guide to using AI at each of the five stages of a blended sequence, three prompts to copy, and rules for using AI with learners. Page 7 shows how to turn one of them into an interactive web page with AI — no coding needed.
 
 <!--
 HOW TO EDIT
@@ -116,7 +116,7 @@ refs: moorhousewong2022 | wiliam2011
 
 ## Asynchronous activities
 kind: section
-On Padlet, Google Classroom, NTU COOL or a shared document. Each one needs a **"respond to others"** step, or learners work alone (Bernard et al., 2009).
+On Padlet, Google Classroom, your school's learning platform or a shared document. Each one needs a **"respond to others"** step, or learners work alone (Bernard et al., 2009).
 refs: bernard2009
 
 ## 9 · Voice wall
@@ -165,7 +165,7 @@ kind: card
 mode: Asynchronous, Padlet or forum
 skill: Writing, reading
 interaction: Learner–learner
-how: A spark (an image, a short scenario), an individual task, a reply to two classmates, and the teacher's summary — the template on page 6.
+how: A spark (an image, a short scenario), an individual task, a reply to two classmates, and the teacher's summary — use the template at the end of this page.
 ai: AI helps create the **spark**: an image, a short dilemma, a fake advert to critique.
 check: Label AI-made images as AI-made; avoid images of real people; the spark leads to a real exchange of opinions.
 refs: salmon2013
@@ -260,6 +260,21 @@ Ask me two short questions that help me think more clearly about what I will try
 Reflection: [paste your own reflection only]
 ```
 
+## E-tivity template
+kind: prompt
+For activity 13. Copy, fill in, and post on Padlet.
+```text
+Title:
+Learners and level:
+Purpose (one sentence: what learners will be able to do):
+Spark (a picture, a 30-second clip, a question — something to react to):
+Your task (what each learner does on their own, and the format: text, voice, video):
+Respond to others (e.g. "Reply to two classmates: ask one question and suggest one better phrase"):
+E-moderator (what I, the teacher, will do: summarise, give feedback, link to the next task):
+Deadlines (task by …, replies by …):
+Which of Moore's interactions it uses:
+```
+
 ## Rules for AI in online classes
 kind: checklist
 - No learner names, voices, faces or work go into an AI tool without consent — and only into tools the school allows
@@ -273,6 +288,6 @@ kind: checklist
 
 ## Discuss
 kind: questions
-- Choose two activities from the bank for your micro-teach. Which of Moore's three interactions does each add?
+- Choose two activities from the bank for your own online class. Which of Moore's three interactions does each add?
 - In which activity would AI save you the most time? In which would checking AI's output take longer than doing it yourself?
 - Which AI use would you **not** allow your learners, and why?

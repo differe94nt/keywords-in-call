@@ -1,6 +1,6 @@
 # The online teacher
 
-What does a language teacher need to teach well online? Two frameworks answer differently: a **pyramid** of skills built in order, and a **matrix** of skills at three levels of expertise. Two studies look closely at the live online classroom: what teachers need for **interaction**, and what the **webcam** shows. Use this page for the self-check on page 6.
+What does a language teacher need to teach well online? Two frameworks answer differently: a **pyramid** of skills built in order, and a **matrix** of skills at three levels of expertise. Two studies look closely at the live online classroom: what teachers need for **interaction**, and what the **webcam** shows.
 
 <!--
 HOW TO EDIT
@@ -32,7 +32,7 @@ angle: Skills need not come in a fixed order, and task design matters more than 
 
 ## The pyramid in teacher workshops
 paper: stickler2020
-angle: The open-access update: four levels and a workshop model that page 6 copies.
+angle: The open-access update: four levels and a workshop model for training online language teachers.
 
 ## Inside the live online lesson
 kind: section

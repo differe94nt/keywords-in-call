@@ -98,7 +98,7 @@ kind: reveal
 
 ## What the research says about TBLT
 kind: section
-Defining papers, a critique and the replies, a meta-analysis and reviews. Free full texts are linked where they are legal; the others are through the NTU library.
+Defining papers, a critique and the replies, a meta-analysis and reviews. Free full texts are linked where they are legal; the others are through your university library.
 
 ## Task-based language teaching: Sorting out the misunderstandings
 kind: card

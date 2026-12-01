@@ -76,4 +76,4 @@ angle: E-tandem, intercultural telecollaboration, COIL — online contact with r
 kind: questions
 - Pick one 11/11 activity. Which of its parts belongs in the pre-live task, the live lesson and the post-live activity?
 - Moorhouse and Wong's teachers found open-ended work hard to give feedback on online. Which tool or AI help would you try, and what would you check?
-- What would an e-tandem between NTU students and learners of Chinese abroad need, so that both sides learn?
+- What would an e-tandem between your students and learners of Chinese abroad need, so that both sides learn?

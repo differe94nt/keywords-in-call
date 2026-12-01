@@ -29,7 +29,7 @@ design:
 - Judge the online lessons you remember from 2020–2022 as crisis teaching, not as evidence about online teaching in general.
 - Plan backwards: outcomes first, then assessment, then the online activities and tools.
 basis: Abstract.
-access: No free full text — use the NTU library.
+access: No free full text — use your university library.
 refs: gacs2020
 
 ## rapanta2020
@@ -69,7 +69,7 @@ found:
 design:
 - Check every online lesson plan for all three types. Recorded lectures are mostly learner–content; a live lesson with no group work has little learner–learner interaction.
 basis: Opening of the editorial (abstract); the three types as defined and used by Bernard et al. (2009).
-access: No free full text — use the NTU library.
+access: No free full text — use your university library.
 refs: moore1989
 
 ## means2013
@@ -89,7 +89,7 @@ design:
 - "Online beats face-to-face" is the wrong lesson. The advantage came with extra time, materials and interaction; the medium alone may not explain it.
 - When you design a blended unit, plan what each part adds — time, resources or interaction — not only where it takes place.
 basis: Abstract.
-access: No free full text — use the NTU library.
+access: No free full text — use your university library.
 refs: means2013
 
 ## bernard2009
@@ -109,7 +109,7 @@ design:
 - Online, interaction has to be **designed in** — it does not happen on its own.
 - Asynchronous materials gain most from built-in interaction: a discussion task, peer feedback or teacher replies.
 basis: Abstract.
-access: No free full text — use the NTU library.
+access: No free full text — use your university library.
 refs: bernard2009
 
 ## grgurovic2013
@@ -129,7 +129,7 @@ design:
 - Strong evidence that technology does no harm and can help — but little evidence on *which* design helps *which* learners.
 - The studies end in 2006. Ask what a meta-analysis cannot tell you about Zoom, Teams or AI tools.
 basis: Abstract.
-access: No free full text — use the NTU library.
+access: No free full text — use your university library.
 refs: grgurovic2013
 
 ## vitta2023
@@ -172,7 +172,7 @@ found:
 design:
 - Combine structured self-study (tutorial CALL) with real communication (CMC) instead of choosing one.
 basis: Abstract.
-access: No free full text — use the NTU library.
+access: No free full text — use your university library.
 refs: blake2011
 
 ## martin2020
@@ -212,7 +212,7 @@ found:
 design:
 - Use the pyramid as a self-check before you teach online: which level are you at, and what is the next step?
 basis: Abstract, and the description and quotation in Stickler et al. (2020).
-access: No free full text — use the NTU library.
+access: No free full text — use your university library.
 refs: hampel2005
 
 ## compton2009
@@ -232,7 +232,7 @@ found:
 design:
 - Compare the two frameworks: for your own online lesson, which matters more — community or task design?
 basis: Abstract, and the summary in Stickler et al. (2020).
-access: Check the NTU library.
+access: Check your university library.
 refs: compton2009
 
 ## stickler2020
@@ -272,7 +272,7 @@ found:
 - **Online teacher interactional** competencies.
 design:
 - In a micro-teach, observe all three separately: did the tools work, was the online space managed, did the talk help learning?
-basis: Abstract. The checklist on page 6 is our own adaptation, not the paper's list.
+basis: Abstract. The observation sheet on page 7 is our own adaptation, not the paper's list.
 download: https://doi.org/10.25405/ncl.34422924
 access: Accepted manuscript in the Newcastle University repository.
 refs: moorhouse2023
@@ -314,7 +314,7 @@ found:
 design:
 - Match each feature to a language purpose: polls for prediction before listening, annotation for noticing in a shared text, breakout rooms for information-gap tasks.
 basis: Abstract.
-access: No free full text — use the NTU library.
+access: No free full text — use your university library.
 refs: kohnke2022
 
 ## lenkaitis2020
@@ -333,7 +333,7 @@ found:
 design:
 - Learners can run small video meetings **without the teacher** if the task, the group size and a reflection step are set.
 basis: Abstract.
-access: No free full text — use the NTU library.
+access: No free full text — use your university library.
 refs: lenkaitis2020
 
 ## castelli2021

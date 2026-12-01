@@ -6,7 +6,7 @@ Today you turn one activity from the **activity bank** (page 6) into an **intera
 HOW TO EDIT
   ## Title   kind: section · card · step (time, do) · checklist · prompt · questions
   Times assume a 150-minute session; step 7 is homework.
-  Menu names (Google Forms, Apps Script, Google Sites, AI tools) described as of 1 Dec 2026 — recheck before each semester.
+  Menu names (Google Forms, Google Sites, AI tools) described as of 1 Dec 2026 — recheck before each semester.
 -->
 
 ## Before you start
@@ -26,32 +26,32 @@ Not every activity in the bank needs a web page. These do well as one; the other
 
 | # (page 6) | Activity | What the page does | Level | What you, the teacher, see |
 |---|---|---|---|---|
-| 3 | Predict, listen, vote | Picture and title → vote → audio player → vote again | C | Live bars: votes before and after listening |
-| 2 | Chat first, then speak | Everyone types one sentence; the teacher reveals them all at once | C | A sentence wall to talk about (names hidden) |
+| 3 | Predict, listen, vote | Picture and title → vote → audio player → vote again | B | Votes before and after listening, in the Sheet |
+| 2 | Chat first, then speak | Everyone types one sentence and sends it | B | All the sentences in the Sheet, to share on screen (hide the nickname column) |
 | 5 | Notice it | Click every past-tense verb in a short text; instant feedback | A or B | Scores and the most-missed words |
 | 1 | Information gap | Link A shows the timetable, link B the trip plan; a box for the final plan | A or B | Each pair's final plan |
-| 7 | Captioned debate | A slider: *how much do you agree?* before and after the debate | C | How opinions moved |
-| 8 | Exit ticket | Two questions and a confidence scale | B or C | All answers in one sheet |
+| 7 | Captioned debate | A slider: *how much do you agree?* before and after the debate | B | How opinions moved |
+| 8 | Exit ticket | Two questions and a confidence scale | B | All answers in one sheet |
 | 11 | Watch, answer, bring a question | Video, three questions, one question of my own | B | Answers and learner questions before the lesson |
 | 16 | Small-group meeting | Role cards, an agenda, a timer, a 3-line report box | A or B | Each group's report |
 
-Levels A, B and C are explained in the next card.
+Levels A and B are explained in the next card.
 
 ## Can I see my learners' answers instantly?
 kind: card
 wide: yes
-Yes — but a single HTML file on its own cannot. It only runs on each learner's device, so their answers go nowhere. To see them, the page has to **send** each answer somewhere you can watch. There are three levels:
+Yes — but a single HTML file on its own cannot. It only runs on each learner's device, so their answers go nowhere. To see them, the page has to **send** each answer somewhere you can watch. Today we use two levels:
 
-| | A · Self-check page | B · Page + Google Form | C · Google Apps Script live board |
-|---|---|---|---|
-| **How it works** | The page checks answers and gives feedback; nothing is sent | The page sends each answer to your Google Form in the background | Google hosts your page and saves answers to your Google Sheet; a second **teacher view** shows them live |
-| **What you see** | Nothing — learners type their score in the meeting chat | A new row in the form's linked Sheet a few seconds after each answer (refresh to see it) | A teacher page that **updates itself every few seconds**; share it on screen in the live lesson |
-| **Extra setup** | None | About 15 minutes: make a form, copy one link | About 30 minutes: paste two files, deploy once |
-| **What learners open** | The file, or a link if you host it | The file, or a link if you host it | One link — no hosting needed |
-| **Data you keep** | None | Nickname + answers, in your Google account | Nickname + answers, in your Google account |
-| **Best for** | A first build; practice games | Exit tickets, quizzes, homework | Votes, sentence walls — anything the class looks at together |
+| | A · Self-check page | B · Page + Google Form |
+|---|---|---|
+| **How it works** | The page checks answers and gives feedback; nothing is sent | The page sends each answer to your Google Form in the background |
+| **What you see** | Nothing — learners type their score in the meeting chat | A new row in the form's linked Sheet a few seconds after each answer; share the Sheet on screen |
+| **Extra setup** | None | About 15 minutes: make a form, copy one link |
+| **What learners open** | The file, or a link if you host it | The file, or a link if you host it |
+| **Data you keep** | None | Nickname + answers, in your Google account |
+| **Best for** | A first build; practice games | Votes, exit tickets, quizzes, homework |
 
-Start with **A**. Add B or C once version 1 works.
+Start with **A**. Add B once version 1 works.
 
 ## When a ready-made tool is better
 kind: card
@@ -169,33 +169,8 @@ Send it to the form's "formResponse" address with fetch and mode "no-cors". Afte
 If sending fails, the activity must still work normally. Change nothing else. Give me the complete file again.
 ```
 
-## Prompt · Level C: a live board with Google Apps Script
-kind: prompt
-For a teacher view that updates itself. You paste two files into Google's script editor; the AI writes them and the steps.
-```text
-I am an English teacher with no coding background. Build my activity as a Google Apps Script web app with a live teacher view.
-
-THE ACTIVITY: [paste your brief from the first prompt, parts 1–5]
-
-WHAT I NEED:
-1 Two files, Code.gs and Index.html, each complete in its own code block so I can copy and paste them.
-2 Learners open one link. They type a nickname (no real names, no email), do the activity, and each answer is saved as a new row in the Google Sheet the script belongs to: time, round, nickname, question, answer, correct or not.
-3 A teacher view at the same link with ?view=teacher at the end, protected by a PIN that I choose and that is checked in Code.gs, not in the page.
-4 The teacher view updates itself every 5 seconds and shows the answers as [a bar chart of votes / a wall of sentences / a score table]. Add a "Hide nicknames" button for sharing my screen, and a "New round" button that starts a new round without deleting old answers.
-5 Use LockService so answers sent at the same moment are not lost.
-6 No outside libraries. No login for learners. Works on phones.
-
-Then give me numbered steps for a beginner:
-- create the Sheet and open Extensions → Apps Script; where to paste each file;
-- deploy as a web app (Execute as: Me; Who has access: Anyone);
-- what the "Google hasn't verified this app" warning means when I authorise my own script;
-- where to find the learner link and how to open the teacher view;
-- how to update the same link after I change the code (Manage deployments → Edit → New version).
-```
-
 ## Sharing the page
 kind: card
-- **Level C:** share the web-app link. Learners see a small Google notice at the top; that is normal.
 - **Levels A and B — send the file:** upload the .html file to your class platform or chat. It opens in any browser on a laptop; on some phones it opens as text — test on both.
 - **Levels A and B — a link through Google Sites:** in a new Google Site, **Insert → Embed → Embed code**, paste the whole file, then **Publish**. Learners get one link that works on phones.
 - **The AI tool's own share link:** some tools can share the preview. Check whether learners must sign in, and test again — answers sent to a form are often blocked inside a preview.
@@ -209,7 +184,7 @@ Steps 1–6 in class (about 150 minutes); step 7 is homework.
 kind: step
 time: 10 minutes
 do:
-- Each group chooses **one activity** from the table above (or another from page 6) and **one level**: A, B or C.
+- Each group chooses **one activity** from the table above (or another from page 6) and **one level**: A or B.
 - Write one sentence: *By the end, my learners will be able to …*
 
 ## Write the brief
@@ -241,7 +216,6 @@ kind: step
 time: 30 minutes
 do:
 - **Level B:** make the form, copy the pre-filled link, run the Level B prompt.
-- **Level C:** make the Sheet, run the Level C prompt, follow its steps to deploy.
 - **Level A:** host it on Google Sites, or add a results screen that tells learners what to type in the chat.
 - Send **three fake answers** from your own phone. Did they arrive? How long did they take?
 
@@ -250,7 +224,7 @@ kind: step
 time: 30 minutes (2 rounds)
 do:
 - Everyone joins the video meeting **with headphones**. Group A posts its link in the chat; everyone else joins as learners **on their phones**.
-- Group A teaches **5 minutes** around its page: set up the task, let learners play, then share the **teacher view** or Sheet on screen and use what it shows — *what did most of you choose? why?* — ending with **learner–learner talk** in breakout rooms.
+- Group A teaches **5 minutes** around its page: set up the task, let learners play, then share the **Sheet** on screen and use what it shows — *what did most of you choose? why?* — ending with **learner–learner talk** in breakout rooms.
 - Observers use the **e-CIC observation sheet** below. Then 5 minutes of feedback, and swap.
 refs: moorhouse2023 | guichon2016
 
@@ -273,7 +247,7 @@ wide: yes
 | Did the link open first time, on phones too? | Were instructions clear before learners opened the page? | Did the teacher use the results to start talk, not just show them? |
 | Did the teacher recover from a problem quickly? | Did everyone know when to use the page and when to speak? | Did the teacher wait long enough after a question (allowing for delay)? |
 | Could learners see and hear what they needed? | Was the time on the page right? | Did learners talk to each other, not only to the page? |
-| Was the teacher view easy to read when shared? | Did anyone get left out (old phone, weak connection)? | Did the teacher's feedback help learners say it better? |
+| Was the Sheet easy to read when shared? | Did anyone get left out (old phone, weak connection)? | Did the teacher's feedback help learners say it better? |
 The three column headings are the three competencies in Moorhouse, Li and Walsh (2023). The questions in each column are **our own adaptation**, not the paper's list.
 refs: moorhouse2023 | guichon2016
 
@@ -292,6 +266,6 @@ kind: checklist
 ## Reflect
 kind: questions
 - Which part of the brief did the AI get most wrong at first? What did you add to fix it?
-- Did seeing answers instantly change what you said to the class? Would you use level A, B or C again — and for which activity?
+- Did seeing answers instantly change what you said to the class? Would you use level A or B again — and for which activity?
 - Where in your page is the learner–learner interaction? If there is none, where in the lesson does it happen?
 - What would you never let an AI page collect from your learners?

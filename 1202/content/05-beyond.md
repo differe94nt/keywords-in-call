@@ -19,23 +19,23 @@ kind: section
 Moorhouse and Wong's **Blended Online Instructional Sequence**, with an English example of ours. The model has not been tested.
 refs: moorhousewong2022
 
-## 1 · Pre-live task
+## Pre-live task
 kind: step
 do: Learners prepare asynchronously and send the teacher evidence — e.g. watch a 4-minute teacher-made video about making complaints, then answer three questions on a Google Form.
 
-## 2 · Live lesson
+## Live lesson
 kind: step
 do: Synchronous class on a video platform — e.g. a breakout-room role-play: a hotel guest complains, the receptionist responds. Groups report back.
 
-## 3 · Post-live activity
+## Post-live activity
 kind: step
-do: Extend the learning, like homework — e.g. each learner records a 1-minute complaint on Padlet or Flip and comments on two classmates' recordings.
+do: Extend the learning, like homework — e.g. each learner records a 1-minute complaint on Padlet and comments on two classmates' recordings.
 
-## 4 · Analysis
+## Analysis
 kind: step
 do: The teacher reviews the post-live work — e.g. listens to the recordings and notes common problems with polite requests.
 
-## 5 · Feedback
+## Feedback
 kind: step
 do: The teacher gives feedback in a suitable mode — e.g. a 3-minute feedback video to the whole class, plus written comments to individuals. This leads into the next pre-live task.
 

@@ -1,6 +1,6 @@
 # Sources
 
-Readings on online teaching for pages 1–6. Every journal reference was checked against its DOI record (Crossref) on 30 November 2026, and each summary card says whether it was written from the full text or from the abstract only. Free full texts are linked only where they are legal: open-access versions, PubMed Central, or the authors' versions in university repositories.
+Readings on online teaching for pages 1–7. Every journal reference was checked against its DOI record (Crossref) on 30 November 2026, and each summary card says whether it was written from the full text or from the abstract only. Free full texts are linked only where they are legal: open-access versions, PubMed Central, or the authors' versions in university repositories.
 
 <!-- ## id + apa/doi = a reference; other ## blocks render as cards -->
 
@@ -11,6 +11,7 @@ wide: yes
 - **Hodges et al. (2020)** is a magazine article without a DOI. Its full text could not be checked for this page; the card gives only its main argument.
 - **Garrison, Anderson & Archer** is usually cited as 2000; the DOI record dates the issue 1999. The card on page 1 describes the framework as widely used; the full text was not checked.
 - **Salmon (2013)** is a book without a DOI.
+- **AI on page 7:** Kohnke et al. (2023) was checked against Crossref on 1 December 2026 (abstract only). The Aryadoust papers and Wiliam (2011) are summarised on the [11/25 page](../1125/#p-r). The ways of using AI in the activity bank are our suggestions, not research findings.
 - **Online-first dates.** Kohnke & Moorhouse and Moorhouse, Li & Walsh first appeared online in 2020–2021; we cite the year of the journal issue.
 - **Not language-specific:** Means et al., Bernard et al., Martin et al., Castelli & Sarvary, Bailenson, Rapanta et al. and Garrison et al. studied online education in general. Moore wrote about distance education in general.
 
@@ -101,6 +102,26 @@ doi: 10.1007/s40692-021-00195-8
 ## odowd2018
 apa: O'Dowd, R. (2018). From telecollaboration to virtual exchange: State-of-the-art and the role of UNICollaboration in moving forward. *Journal of Virtual Exchange, 1*, 1–23.
 doi: 10.14705/rpnet.2018.jve.1
+
+## kohnke2023
+apa: Kohnke, L., Moorhouse, B. L., & Zou, D. (2023). ChatGPT for language teaching and learning. *RELC Journal, 54*(2), 537–550.
+doi: 10.1177/00336882231162868
+
+## goh2025
+apa: Goh, C. C. M., & Aryadoust, V. (2025). Developing and assessing second language listening and speaking: Does AI make it better? *Annual Review of Applied Linguistics, 45*, 179–199.
+doi: 10.1017/s0267190525100111
+
+## llmlisten
+apa: Aryadoust, V., Zakaria, A., & Jia, Y. (2024). Investigating the affordances of OpenAI's large language model in developing listening assessments. *Computers and Education: Artificial Intelligence, 6*, Article 100204.
+doi: 10.1016/j.caeai.2024.100204
+
+## ylgenai
+apa: Aryadoust, V., & Zakaria, A. (2026). Formative assessment of speaking for young learners using customized generative AI. In C. C. M. Goh, R. L. Sabnani, & W. A. Renandya (Eds.), *Second language oracy development for young learners: Listening, speaking and thinking* (pp. 211–224). Springer.
+doi: 10.1007/978-981-95-7526-8_15
+
+## wiliam2011
+apa: Wiliam, D. (2011). What is assessment for learning? *Studies in Educational Evaluation, 37*(1), 3–14.
+doi: 10.1016/j.stueduc.2011.03.001
 
 ## salmon2013
 apa: Salmon, G. (2013). *E-tivities: The key to active online learning* (2nd ed.). Routledge.

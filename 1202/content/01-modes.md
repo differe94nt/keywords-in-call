@@ -1,6 +1,6 @@
 # Online or remote?
 
-Most of us learned or taught "online" during COVID-19. The research says much of that was **emergency remote teaching**, which is not the same as a **planned online course**. This page sorts out the terms and three frameworks used in the rest of the week: **modes** (when and where learning happens), **three types of interaction** and **presence**. Pages 2–5 give the evidence, the teacher's skills, live lessons and work beyond the live lesson. Page 6 is the hands-on lab.
+Most of us learned or taught "online" during COVID-19. The research says much of that was **emergency remote teaching**, which is not the same as a **planned online course**. This page sorts out the terms and three frameworks used in the rest of the week: **modes** (when and where learning happens), **three types of interaction** and **presence**. Pages 2–5 give the evidence, the teacher's skills, live lessons and work beyond the live lesson. Page 6 is the hands-on lab, and page 7 is a bank of sixteen online activities with ways AI can help.
 
 <!--
 HOW TO EDIT

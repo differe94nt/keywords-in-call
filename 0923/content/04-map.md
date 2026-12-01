@@ -92,7 +92,7 @@ links: 13
 ## W13 · Online teaching: modes, evidence, skills, live and asynchronous lessons
 week: 13
 date: 12/02
-note: As taught (originally planned: digital assessment and test design; assessment purposes and validity were covered in W12). Groups read twenty studies on emergency remote versus planned online teaching, interaction and presence, the evidence on online, blended and flipped learning, online teaching skills, cameras and fatigue, and blended sequences and virtual exchange. In the online lab they compared camera, voice and chat, taught a five-minute online micro-teach observed with an e-CIC sheet, turned it into a five-stage blended sequence, and wrote an asynchronous e-tivity.
+note: As taught (originally planned: digital assessment and test design; assessment purposes and validity were covered in W12). Groups read twenty studies on emergency remote versus planned online teaching, interaction and presence, the evidence on online, blended and flipped learning, online teaching skills, cameras and fatigue, and blended sequences and virtual exchange. In the online lab they compared camera, voice and chat, taught a five-minute online micro-teach observed with an e-CIC sheet, turned it into a five-stage blended sequence, and wrote an asynchronous e-tivity, drawing on a bank of sixteen online activities with ways AI can help at each stage.
 links: 14
 
 ## W14 · Ethics, privacy, copyright, academic integrity

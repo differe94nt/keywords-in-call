@@ -50,7 +50,7 @@ refs: castelli2021 | bailenson2021 | guichon2016 | garrison2000
 kind: step
 time: 50 minutes
 do:
-- **Plan (15 min):** each group takes the activity it built on 11/11 (or its Mizou bot task from 11/25) and plans **5 minutes** of it as a live online lesson. Use at least **two** features from the "From feature to task" table on page 4, and at least one **breakout-room** phase.
+- **Plan (15 min):** each group takes the activity it built on 11/11 (or its Mizou bot task from 11/25, or an activity from the **activity bank** on page 7) and plans **5 minutes** of it as a live online lesson. Use at least **two** features from the "From feature to task" table on page 4, and at least one **breakout-room** phase.
 - **Teach (2 × 10 min):** pairs of groups join one breakout room. Group A teaches Group B for 5 minutes, then 5 minutes of feedback; then swap.
 - **Observe:** while one group teaches, the other group's members each watch one column of the **e-CIC observation sheet** below.
 - **Revise (5 min):** change one thing in your plan based on the feedback.
@@ -62,6 +62,7 @@ time: 30 minutes
 do:
 - Turn your micro-teach into a **blended sequence** using Moorhouse and Wong's five stages (page 5): pre-live task → live lesson → post-live activity → analysis → feedback.
 - For each stage, name **the tool**, **the type of interaction** (learner–content, learner–teacher, learner–learner) and **which presence** it builds (social, cognitive, teaching).
+- Add **AI to one stage** using the table on page 7, and write what you will check before learners see its output.
 - Put it on **one slide** in the class deck. Two groups present (2 minutes each); the class asks: *where is the learner–learner interaction?*
 refs: moorhousewong2022 | moore1989 | rapanta2020 | bernard2009
 

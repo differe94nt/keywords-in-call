@@ -134,6 +134,7 @@ thead th{background:var(--green-soft);font-size:.78rem;text-transform:uppercase;
 html[data-theme="dark"] .cta a.go{background:var(--green);color:#16200E}
 .cta a.go:hover{opacity:.9}
 .cta p{margin:0;font-size:.9rem;color:var(--fg-soft);flex:1 1 260px}
+.cta a.teacher{font-size:.8rem;color:var(--fg-soft);white-space:nowrap}
 .banner{background:var(--paper);border:1px solid var(--burnt);border-left-width:4px;border-radius:10px;padding:.8rem 1rem;margin-bottom:1rem;font-size:.9rem}
 footer{border-top:1px solid var(--line);padding:1.2rem 0 2.5rem;font-size:.78rem;color:var(--fg-soft)}
 @media print{header.top,.pager,.copyrow{display:none}.phase{display:block!important;break-before:page}pre{white-space:pre-wrap}}
@@ -303,7 +304,7 @@ function renderItems(items){
 /* ── page ── */
 $("#who").innerHTML=esc(CONFIG.instructor)+"<span>"+esc(CONFIG.course)+" · "+esc(CONFIG.title)+"</span>";
 $("#topLinks").innerHTML=CONFIG.links.map(([t,u])=>'<a class="pill" href="'+u+'">'+esc(t)+"</a>").join("")+'<button class="pill" id="theme">Dark</button>';
-$("#cta").innerHTML='<a class="go" href="'+esc(CONFIG.app)+'" target="_blank" rel="noopener">Open class tasks ↗</a><p>Log in with your student ID. First time? Use the class password your teacher announces, then change it. 用學號登入，第一次請用老師公布的初始密碼，登入後可自己改密碼。</p>';
+$("#cta").innerHTML='<a class="go" href="'+esc(CONFIG.app)+'" target="_blank" rel="noopener">Open class tasks ↗</a><p>Log in with your student ID. First time? Use the class password your teacher announces, then change it. Tap <b>EN / 中文</b> at the top to switch language. 用學號登入，第一次請用老師公布的初始密碼，登入後可自己改密碼；右上角可切換中英文。</p><a class="teacher" href="'+esc(CONFIG.app)+'?page=teacher" target="_blank" rel="noopener">Teacher 教師登入 ↗</a>';
 $("#foot").textContent=CONFIG.instructor+" · "+CONFIG.course+" · Text lives in content/*.md. Answers are saved in the class system, not on this page.";
 $("#nav").innerHTML=CONFIG.pages.map(([k,t],i)=>'<button class="ph" data-go="'+k+'" aria-current="'+(i===0)+'"><b>'+(k==="r"?"·":"0"+k)+"</b>"+esc(t)+"</button>").join("");
 function applyTheme(t){document.documentElement.dataset.theme=t;$("#theme").textContent=t==="dark"?"Light":"Dark";store.set("course-theme",t)}

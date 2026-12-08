@@ -8,7 +8,7 @@ Use the **Open class tasks** button at the top of this page, on your phone or la
 
 ## Log in with your student ID
 kind: step
-Type your student ID (學號). The first time, use the class password your teacher announces in class.
+Type your student ID (學號). The first time, use the class password your teacher announces in class. The page works in English or Chinese — tap **EN / 中文** at the top right to switch.
 
 ## Change your password
 kind: step

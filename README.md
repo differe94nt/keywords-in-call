@@ -19,6 +19,7 @@ seminar/
   1111/                   week 10 — four skills: research, activity board (40 activities × 9 tools), build with AI, present
   1021/                   week 7 — learner language: group vs AI error analysis
   final/                  final project and portfolio guide (both tracks, pitch session)
+  classroom/              class tasks & peer review: link to the Apps Script task app, log-in steps, five-aspect peer review rubric, privacy FAQ
   ai-tools/               AI materials studio: tools, Gemini Notebook manual, prompts, issues
     index.html            five phases, profile flip cards, homework source guides, worksheet export
     content/              learner analysis, corpus lab, digital design, assignment, sources

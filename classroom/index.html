@@ -18,7 +18,7 @@ const CONFIG = {
   kicker: "In class",
   storeKey: "classroom-guide",
   app: "https://script.google.com/macros/s/AKfycbzBFw03NqSMR2AaL20HvSmtCXaW6B3dXrpenkw59ku5lS3war9rid2Ryt2CENw3jvT-/exec",
-  pages: [["1","Log in & answer"],["2","Peer review rubric"],["3","Privacy & FAQ"]],
+  pages: [["1","Log in & answer"],["2","Peer review rubric"],["3","Privacy & FAQ"],["4","Self-assessment 自評"],["5","Course feedback 回饋"]],
   links: [["09/16 · Keywords","../"],["09/23 · Evaluation","../0923/"],["09/30 · Learners","../0930/"],["10/21 · Learner language","../1021/"],["11/11 · Four skills","../1111/"],["11/25 · Tasks, assessment & AI","../1125/"],["12/02 · Online teaching","../1202/"],["Final project","../final/"],["AI studio","../ai-tools/"]]
 };
 </script>
@@ -253,7 +253,7 @@ function chips(ids){
 
 /* ── items ── */
 const LABELS={who:"Who",when:"When",what:"What",why:"Why it matters",how:"How",best:"Best for",start:"How to start",limit:"Watch out",access:"Access and age",do:"Do this",check:"Check",tip:"Tip",theory:"Theory",design:"Design decision",ask:"Ask",example:"Example",avoid:"Avoid",evidence:"Evidence",output:"You leave with",time:"Time"};
-const SKIP=new Set(["kind","badge","refs","link","now","copy","date","id"]);
+const SKIP=new Set(["kind","badge","refs","link","now","copy","date","id","wide"]);
 function fieldsHtml(f){
   return Object.keys(f).filter(k=>!SKIP.has(k)).map(k=>{
     const v=f[k], label=LABELS[k]||k.replace(/_/g," ");
@@ -374,7 +374,9 @@ async function load(){
 window.CONTENT_FILES={
   "1":"content/01-login.md",
   "2":"content/02-rubric.md",
-  "3":"content/03-faq.md"
+  "3":"content/03-faq.md",
+  "4":"content/04-self.md",
+  "5":"content/05-feedback.md"
 };
 load();
 </script>
